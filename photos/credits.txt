@@ -1,0 +1,57 @@
+Defense · Introduction to Cybersecurity — Photo Credits & Licenses
+All photos are real, object-only images from Wikimedia Commons (no people, no animals).
+Downloaded thumbnails were resized for the course.
+
+serverroom.jpg — CERN Computer Center 04.jpg · SimonWaldherr · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_04.jpg
+
+datacenter.jpg — BalticServers data center.jpg · BalticServers.com · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg
+
+rack.jpg — Servers in a Rack.jpg · Abigor · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg
+
+switch.jpg — Network switches.jpg · ShakataGaNai · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Network_switches.jpg
+
+router.jpg — TP-Link AX1500 Wi-Fi 6 Router Front.jpg · Abhi25t · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:TP-Link_AX1500_Wi-Fi_6_Router_Front.jpg
+
+wifi.jpg — Access Point UniFi.jpg · Sabbo91 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Access_Point_UniFi.jpg
+
+fiber.jpg — Colorful fibers.jpg · Daniel Photos · CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File:Colorful_fibers.jpg
+
+cables.jpg — EFTA00002523 - Cluttered server rack with numerous colorful cables connected to a UniFi switch and other networking equipment.jpg · Federal Bureau of Investigation · Public domain
+https://commons.wikimedia.org/wiki/File:EFTA00002523_-_Cluttered_server_rack_with_numerous_colorful_cables_connected_to_a_UniFi_switch_and_other_networking_equipment.jpg
+
+cpu.jpg — Processors.jpg · Electrickery · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Processors.jpg
+
+ram.jpg — Assorted DDR3 desktop memory modules (Crucial Ballistix, Crucial, Lenovo and Ramaxel).jpg · ITEagle Europe - Sebastiaan Broekhoven · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Assorted_DDR3_desktop_memory_modules_(Crucial_Ballistix,_Crucial,_Lenovo_and_Ramaxel).jpg
+
+ssd.jpg — 2023 Dysk SSD Kingston NV2 2TB.jpg · Jacek Halicki · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:2023_Dysk_SSD_Kingston_NV2_2TB.jpg
+
+hdd.jpg — 8Platinen-harddisc hg.jpg · Hannes Grobe · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:8Platinen-harddisc_hg.jpg
+
+circuit.jpg — A1 CPU PCB.jpg · tony_duell · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:A1_CPU_PCB.jpg
+
+keyboard.jpg — QWERTY keyboard.jpg · MichaelMaggs · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:QWERTY_keyboard.jpg
+
+oscilloscope.jpg — Modern Digital Oscilloscope.jpg · Wilson Monse · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Modern_Digital_Oscilloscope.jpg
+
+padlock.jpg — A Padlock.jpg · Kid Keen 47 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:A_Padlock.jpg
+
+usbkey.jpg — 3usbsticks.jpg · Hundehalter · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:3usbsticks.jpg
+
+cctv.jpg — Axis 214 PTZ Camera.jpg · Kkmurray · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Axis_214_PTZ_Camera.jpg
